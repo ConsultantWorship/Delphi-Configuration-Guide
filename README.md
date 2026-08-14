@@ -11,20 +11,20 @@ Notes for users who need Delphi running on Windows — especially when delphi se
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://delphi.wonderchain.fun/">
+  <a href="https://delphi.kolmods.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [delphi.wonderchain.fun](https://delphi.wonderchain.fun/) |
-| **URL** | `https://delphi.wonderchain.fun/` |
+| **Page** | [delphi.kolmods.com](https://delphi.kolmods.com/) |
+| **URL** | `https://delphi.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (delphi.wonderchain.fun)](https://delphi.wonderchain.fun/)
+1. Open the [setup page (delphi.kolmods.com)](https://delphi.kolmods.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
